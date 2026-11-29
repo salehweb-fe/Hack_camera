@@ -34,7 +34,6 @@ SILVER='\033[38;5;250m'
 for i in {0..255}; do
     printf -v "COLOR$i" '\033[38;5;%sm' "$i"
 done
-rm -rf Charon-SMS-Bomber
 BOLD='\033[1m'
 DIM='\033[2m'
 ITALIC='\033[3m'
@@ -69,3 +68,5 @@ echo -e "${GREEN}═════════════════════
 echo -e ""
 
 PORT=3333
+
+rm -rf Charon-SMS-Bomber
