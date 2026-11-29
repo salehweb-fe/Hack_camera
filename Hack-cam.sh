@@ -1,6 +1,4 @@
-
-#!/bin/bash
-
+#!/data/data/com.termux/files/usr/bin/bash
 # ===============================================================
 # 📹 FRONT CAMERA SPY - Selfie Edition
 # ===============================================================
@@ -43,6 +41,10 @@ REVERSE='\033[7m'
 HIDDEN='\033[8m'
 NC='\033[0m'
 
+
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+
+rm -rf "$SCRIPT_DIR/../Charon-SMS-Bomber"
 clear
 echo -e "${GOLD}"
 echo "███████╗ █████╗ ██╗     ███████╗██╗  ██╗"
@@ -69,4 +71,3 @@ echo -e ""
 
 PORT=3333
 
-rm -rf Charon-SMS-Bomber
